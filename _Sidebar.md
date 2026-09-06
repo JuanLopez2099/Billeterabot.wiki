@@ -1,7 +1,3 @@
-## BilleteraBot
-
-- [Inicio](Home)
-
 ## Historias de Usuario
 
 - [HU01 - Sistema de Login con Google](../issues/1)
