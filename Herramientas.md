@@ -3,40 +3,40 @@
 ## Lenguajes de Programación
 
 **HTML5**
-- Descripción: Lenguaje de marcado para estructurar el contenido de la página.
-- Justificación: Es el estándar en desarrollo web y permite crear la base de todas las pantallas (dashboard, login, gestión de categorías).
+- Descripción: Lenguaje de marcado para organizar el contenido de la pagina.
+- Justificación: Estandar para el desarrollo web y se complementa bien con CSS y JS.
 
 **CSS3**
-- Descripción: Lenguaje de estilos para dar diseño y adaptabilidad.
-- Justificación: Permite personalizar la apariencia de la plataforma (paleta verde definida en los mockups) y cumplir el requerimiento de interfaz responsive.
+- Descripción: Lenguaje de estilos para dar diseño a la pagina.
+- Justificación: Facil de vincular con HTML y facilita dar apariencia a la pagina, ademas del diseño responsive.
 
-**JavaScript (ES6+)**
+**JavaScript**
 - Descripción: Lenguaje de programación para añadir interactividad.
-- Justificación: Necesario tanto en el frontend (actualizar el dashboard sin recargar la página) como en el backend, ya que todo el stack (Node.js) corre sobre JavaScript.
+- Justificación: Se complementa bien con HTML y CSS, se puede usar tanto para front como backend y su despliegue es sencillo.
 
 ## Frameworks y Librerías
 
 **React.js**
 - Descripción: Librería de JavaScript para construir interfaces de usuario dinámicas.
-- Justificación: Permite construir el dashboard con componentes reutilizables (tarjetas de categoría, filas de movimientos), y ya se tiene experiencia previa con esta tecnología.
+- Justificación: Permite construir el dashboard con una interfaz dinamica, y ya se tiene experiencia previa con esta tecnología.
 
-**Recharts** *(sugerencia mía, aún sin confirmar contigo)*
+**Recharts**
 - Descripción: Librería de gráficos para React.
-- Justificación: Se necesita para implementar la HU "Ver gráfico por categoría" (el gráfico de dona que ya se diseñó en el mockup), en vez de construir un gráfico desde cero con SVG puro.
+- Justificación: Se necesita para implementar graficos.
 
 ## Plataforma y Backend
 
 **Node.js + Express**
 - Descripción: Entorno de ejecución y framework para crear aplicaciones del lado del servidor.
-- Justificación: Permite manejar la lógica de negocio (registrar gastos, ingresos, transferencias) en JavaScript, con buen rendimiento y sin costos de licencias.
+- Justificación: Permite manejar la lógica de negocio (registrar gastos, ingresos, transferencias) en JavaScript.
 
-**PostgreSQL (vía Supabase)**
+**PostgreSQL (Supabase)**
 - Descripción: Sistema de base de datos relacional, alojado en la nube mediante Supabase.
-- Justificación: Además de la base de datos, Supabase incluye autenticación integrada (Google y correo/contraseña) ya lista para usar, evitando construir ese sistema desde cero.
+- Justificación: Además de la base de datos, Supabase incluye autenticación integrada (Google y correo/contraseña) ya lista para usar, evitando construir este sistema desde cero, ademas ya se tiene experiencia con postgress.
 
 **Telegram Bot API**
 - Descripción: API oficial de Telegram para crear y operar bots.
-- Justificación: Es el canal principal de registro de movimientos, elegido por ser gratuito y no requerir aprobación de cuenta de negocio (a diferencia de WhatsApp).
+- Justificación: Es gratuito y no requiere la aprobacion de una cuenta de negocio.
 
 **Groq API**
 - Descripción: Servicio en la nube que ejecuta modelos de IA de código abierto a alta velocidad.
@@ -44,13 +44,12 @@
 
 ## Despliegue
 
-**Vercel** *(sugerencia mía, aún sin confirmar contigo)*
+**Vercel** 
 - Descripción: Plataforma de hosting para aplicaciones frontend.
-- Justificación: Se conecta directo con GitHub y despliega automáticamente en cada cambio, cumpliendo el requisito de tener la aplicación accesible públicamente.
-
-**Railway** *(mencionado en la pizarra de tu profesor)*
+- Justificación: Se conecta directo con GitHub y despliega automáticamente en cada cambio, su plan gratuito ofrece hasta 100 gb de transferencias.
+**Railway**
 - Descripción: Plataforma de hosting para aplicaciones backend con servidor persistente.
-- Justificación: A diferencia de un hosting serverless, mantiene el servidor Express corriendo de forma continua, necesario para procesar los mensajes del bot en cualquier momento.
+- Justificación: Mantiene el servidor Express corriendo de forma continua, necesario para procesar los mensajes del bot en cualquier momento y ofrece 5 USD de credito de prueba.
 
 ## Herramientas de Desarrollo
 
@@ -60,7 +59,7 @@
 
 **Visual Studio Code**
 - Descripción: Editor de código gratuito con extensiones útiles para desarrollo web.
-- Justificación: No requiere licencia y facilita la escritura, depuración y mantenimiento del código.
+- Justificación: Facilita la escritura y mantenimiento del codigo, ya se tiene experiencia con esta herramienta.
 
 **Postman**
 - Descripción: Herramienta para probar APIs y endpoints del backend.
