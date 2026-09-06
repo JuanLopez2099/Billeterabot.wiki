@@ -1,3 +1,1 @@
-<p align="center">
-  <img width="320" alt="billeterabot-mobile-mockup" src="https://github.com/user-attachments/assets/539e0730-1384-4c14-a80e-24a4092fd96b" />
-</p>
+<img width="828" height="643" alt="image" src="https://github.com/user-attachments/assets/d3aa5609-6819-4b3b-9abc-855b6cbc8948" />
