@@ -12,4 +12,6 @@ Desarrollar una aplicación web con un bot de Telegram integrado que permita a l
 
 ## Autor
 
-Juan Camilo Lopez Gonzalez | 2220240233
+| Nombre | Codigo |
+|---|---|
+Juan Camilo Lopez | 2220242033
