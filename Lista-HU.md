@@ -1,0 +1,24 @@
+| Identificador | Nombre | Descripción |
+|---|---|---|
+| [HU001](https://github.com/JuanLopez2099/Billeterabot/issues/1) | Login con Google | Como usuario, quiero iniciar sesión con mi cuenta de Google, para acceder sin crear una contraseña nueva |
+| [HU002](https://github.com/JuanLopez2099/Billeterabot/issues/2) | Login con correo y contraseña | Como usuario, quiero iniciar sesión con correo y contraseña, para acceder sin depender de una cuenta de Google |
+| [HU003](https://github.com/JuanLopez2099/Billeterabot/issues/3) | Cerrar sesión | Como usuario, quiero cerrar sesión, para proteger mi cuenta en un dispositivo compartido |
+| [HU004](https://github.com/JuanLopez2099/Billeterabot/issues/4) | Vincular cuenta de Telegram | Como usuario, quiero vincular mi cuenta de Telegram con mi cuenta web, para que el bot sepa quién soy |
+| [HU005](https://github.com/JuanLopez2099/Billeterabot/issues/5) | Registrar gasto por bot | Como usuario, quiero enviarle un mensaje al bot con mi gasto (ej. "gasté 15000 en cena"), para registrarlo sin abrir la web |
+| [HU006](https://github.com/JuanLopez2099/Billeterabot/issues/6) | Gestionar categorías | Como usuario, quiero crear, editar y eliminar mis propias categorías de gasto, para organizar mis gastos como a mí me haga sentido |
+| [HU007](https://github.com/JuanLopez2099/Billeterabot/issues/7) | Bot avisa si no entiende el mensaje | Como usuario, quiero que el bot me avise cuando no entendió mi mensaje, para poder corregirlo |
+| [HU008](https://github.com/JuanLopez2099/Billeterabot/issues/8) | Ver lista de gastos | Como usuario, quiero ver la lista de mis gastos registrados, para revisar en qué he gastado |
+| [HU009](https://github.com/JuanLopez2099/Billeterabot/issues/9) | Editar un gasto | Como usuario, quiero editar un gasto ya registrado, para corregir errores de monto o categoría |
+| [HU010](https://github.com/JuanLopez2099/Billeterabot/issues/10) | Eliminar un gasto | Como usuario, quiero eliminar un gasto mal registrado, para mantener mis datos correctos |
+| [HU011](https://github.com/JuanLopez2099/Billeterabot/issues/11) | Ver resumen mensual | Como usuario, quiero ver un resumen de cuánto he gastado en el mes actual, para conocer mi total mensual |
+| [HU012](https://github.com/JuanLopez2099/Billeterabot/issues/12) | Ver gráfico por categoría | Como usuario, quiero ver un gráfico de mis gastos agrupados por categoría, para identificar en qué gasto más |
+| [HU013](https://github.com/JuanLopez2099/Billeterabot/issues/13) | Registrar ingreso por bot | Como usuario, quiero enviarle un mensaje al bot con un ingreso, para registrarlo sin abrir la web |
+| [HU014](https://github.com/JuanLopez2099/Billeterabot/issues/14) | Ver lista de ingresos | Como usuario, quiero ver la lista de mis ingresos registrados, para revisar cuánto y cuándo he recibido dinero |
+| [HU015](https://github.com/JuanLopez2099/Billeterabot/issues/15) | Editar un ingreso | Como usuario, quiero editar un ingreso ya registrado, para corregir errores de monto o descripción |
+| [HU016](https://github.com/JuanLopez2099/Billeterabot/issues/16) | Eliminar un ingreso | Como usuario, quiero eliminar un ingreso mal registrado, para mantener mis datos correctos |
+| [HU017](https://github.com/JuanLopez2099/Billeterabot/issues/17) | Ver saldo disponible | Como usuario, quiero ver mi saldo disponible calculado automáticamente, para saber cuánto dinero tengo realmente después de mis ingresos y gastos |
+| [HU018](https://github.com/JuanLopez2099/Billeterabot/issues/18) | Ver historial de movimientos | Como usuario, quiero ver mis gastos e ingresos juntos en una sola lista ordenada por fecha, para tener una vista completa de toda mi actividad financiera |
+| [HU019](https://github.com/JuanLopez2099/Billeterabot/issues/19) | Pagina responsive | Como usuario, quiero poder usar Billeterabot desde mi celular, para consultar y gestionar mis gastos sin depender de un computador |
+| [HU020](https://github.com/JuanLopez2099/Billeterabot/issues/20) | Crear cuenta con correo y contraseña | Como usuario, quiero registrarme con mi correo y una contraseña, para tener acceso a Billeterabot sin depender de Google |
+| [HU021](https://github.com/JuanLopez2099/Billeterabot/issues/21) | Registrar transferencia entre cuentas | Como usuario, quiero enviarle un mensaje al bot indicando que transferí dinero entre mis cuentas (ej. "transferí 50000 de Nequi a Bancolombia"), para llevar registro de mis movimientos entre cuentas |
+| [HU022](https://github.com/JuanLopez2099/Billeterabot/issues/22) | Ver lista de transferencias | Como usuario, quiero ver la lista de mis transferencias registradas, para revisar los movimientos que he hecho entre mis cuentas |
