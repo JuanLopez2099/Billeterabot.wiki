@@ -95,9 +95,9 @@ classDiagram
     VinculacionService ..> CodigoVinculacion : crea/retorna
     GroqInterpreterService ..> MovimientoInterpretado : retorna
 
-    Gasto ..|> Interface
-    Ingreso ..|> Interface
-    Transferencia ..|> Interface
+    Gasto ..|> Movimiento
+    Ingreso ..|> Movimiento
+    Transferencia ..|> Movimiento
 ```
 
 ```mermaid
