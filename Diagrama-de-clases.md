@@ -26,8 +26,8 @@ classDiagram
     class GroqInterpreterService {
         +interpretarMensaje(texto: String) MovimientoInterpretado
     }
-    class Interface {
-        <<Interface>>
+    class Movimiento {
+        <<abstract>>
         -id: String
         -usuarioId: String
         -monto: Double
