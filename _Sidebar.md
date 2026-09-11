@@ -24,6 +24,7 @@
 
 - [[Diagrama ER|Diagrama-ER]]
 - [[Diagrama de clases|Diagrama-de-clases]]
+- [[Diagramas de secuencia|Diagramas-de-secuencia]]
 
 ## Herramientas
 
