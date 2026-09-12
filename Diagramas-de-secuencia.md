@@ -1,6 +1,8 @@
 ## Registrar gasto/ingreso telegram
-<img width="1472" height="600" alt="diagrama_gasto_ingreso" src="https://github.com/user-attachments/assets/1d6a6ca6-3887-4f84-afea-23a6c4745a13" />
+<img width="2214" height="600" alt="diagrama_transferencia" src="https://github.com/user-attachments/assets/e0916a89-8211-4a06-8968-6b356fa3ed79" />
+
 
 
 ## Registrar transferencia telegram
-<img width="1472" height="600" alt="diagrama_transferencia" src="https://github.com/user-attachments/assets/7a78f188-20ee-4afe-991a-f2b01a2154cc" />
+<img width="2924" height="600" alt="diagrama_gasto_ingreso" src="https://github.com/user-attachments/assets/e818eed5-9b63-4afa-b041-894355fe9fc5" />
+
