@@ -47,6 +47,7 @@
 **Vercel** 
 - Descripción: Plataforma de hosting para aplicaciones frontend.
 - Justificación: Se conecta directo con GitHub y despliega automáticamente en cada cambio, su plan gratuito ofrece hasta 100 gb de transferencias.
+
 **Railway**
 - Descripción: Plataforma de hosting para aplicaciones backend con servidor persistente.
 - Justificación: Mantiene el servidor Express corriendo de forma continua, necesario para procesar los mensajes del bot en cualquier momento y ofrece 5 USD de credito de prueba.
