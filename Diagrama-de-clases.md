@@ -174,5 +174,6 @@ direction TB
     TelegramBotSistema --> TransferenciaService : usa
     TelegramBotSistema --> VinculacionService : usa
     TelegramBotSistema --> CuentaService : usa
+    TelegramBotSistema --> CategoriaService : usa
     TelegramBotSistema --> GroqInterpreterService : usa
 ```
