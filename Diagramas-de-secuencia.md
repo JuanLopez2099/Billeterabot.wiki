@@ -4,5 +4,5 @@
 
 
 ## Registrar transferencia telegram
-<img width="2924" height="600" alt="diagrama_gasto_ingreso" src="https://github.com/user-attachments/assets/e818eed5-9b63-4afa-b041-894355fe9fc5" />
+<img width="2924" height="650" alt="diagrama_gasto_ingreso" src="https://github.com/user-attachments/assets/e818eed5-9b63-4afa-b041-894355fe9fc5" />
 
