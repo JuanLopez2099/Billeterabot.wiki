@@ -24,9 +24,13 @@
 - Descripción: Librería de gráficos para React.
 - Justificación: Se necesita para implementar graficos.
 
+**grammY**
+- Descripción: Framework de JavaScript para crear bots de Telegram.
+- Justificación: Se utiliza para recibir y procesar mensajes del bot, tanto mediante polling en desarrollo como mediante webhook en producción.
+
 ## Plataforma y Backend
 
-**Node.js + Express**
+**Node.js 22 o superior + Express**
 - Descripción: Entorno de ejecución y framework para crear aplicaciones del lado del servidor.
 - Justificación: Permite manejar la lógica de negocio (registrar gastos, ingresos, transferencias) en JavaScript.
 
@@ -41,6 +45,10 @@
 **Groq API**
 - Descripción: Servicio en la nube que ejecuta modelos de IA de código abierto a alta velocidad.
 - Justificación: Permite que el bot interprete mensajes en lenguaje natural (monto, categoría, tipo de movimiento) sin necesidad de administrar un servidor propio para correr la IA.
+
+**Modelo de IA**
+- Descripción: Se utiliza `openai/gpt-oss-20b` a través de Groq para interpretar mensajes en lenguaje natural y devolver sus datos en formato estructurado.
+- Justificación: Permite utilizar el modo estricto que obliga al modelo a responder siempre con una salida estructurada, en formato JSON.
 
 ## Despliegue
 
