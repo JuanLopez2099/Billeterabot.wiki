@@ -167,5 +167,6 @@ direction TB
     TelegramBotSistema --> TransferenciaService : usa
 ```
 ## Diagrama de conceptual
-<img width="1262" height="741" alt="Diagrama de clases conceptual drawio" src="https://github.com/user-attachments/assets/4bc8bd95-c221-45ee-94c0-27596d3d5ee4" />
+<img width="1262" height="741" alt="Diagrama de clases conceptual drawio" src="https://github.com/user-attachments/assets/5b86f2b5-ad6e-4fec-a493-e9b794402f1c" />
+
 
