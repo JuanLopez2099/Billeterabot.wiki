@@ -1,26 +1,27 @@
+## Diagrama de clases
+```mermaid
 classDiagram
-direction TB
+    direction TB
 
     class Usuario {
         -id: String
         -nombre: String
         -email: String
+        -passwordHash: String
+        -googleId: String
         -telegramChatId: String
         -creadoEn: Date
         +darId() String
         +darNombre() String
         +darEmail() String
+        +tieneGoogle() boolean
         +tieneTelegramVinculado() boolean
         +darCreadoEn() Date
     }
 
-    class SupabaseAuth {
-        <<servicio externo>>
-    }
-
     class UsuarioService {
-        +registrarConCorreo(nombre: String, email: String) Usuario
-        +iniciarSesionConCorreo(email: String) Usuario
+        +registrarConCorreo(nombre: String, email: String, passwordHash: String) Usuario
+        +iniciarSesionConCorreo(email: String, passwordHash: String) Usuario
         +iniciarSesionConGoogle(googleId: String, email: String, nombre: String) Usuario
     }
 
@@ -36,7 +37,7 @@ direction TB
         +marcarComoUsado() void
     }
 
-    class TelegramService {
+    class VinculacionService {
         +generarCodigo(usuarioId: String) CodigoVinculacion
         +validarCodigo(codigo: String) Usuario
     }
@@ -56,7 +57,7 @@ direction TB
         +crearCategoria(usuarioId: String, nombre: String) Categoria
         +editarCategoria(categoriaId: String, nombre: String) Categoria
         +eliminarCategoria(categoriaId: String) void
-        +listarCategorias(usuarioId: String) Categoria[]
+        +listarCategorias(usuarioId: String) List~Categoria~
         +buscarPorNombre(usuarioId: String, nombre: String) Categoria
     }
 
@@ -68,7 +69,7 @@ direction TB
     }
 
     class CuentaService {
-        +listarCuentas() Cuenta[]
+        +listarCuentas() List~Cuenta~
         +buscarPorNombre(nombre: String) Cuenta
     }
 
@@ -95,7 +96,7 @@ direction TB
 
     class GastoService {
         +crearGasto(usuarioId: String, categoriaId: String, monto: Double, cuentaId: String, descripcion: String, fecha: Date) Gasto
-        +listarGastos(usuarioId: String, orden: String) Gasto[]
+        +listarGastos(usuarioId: String, orden: String) List~Gasto~
         +editarGasto(gastoId: String, monto: Double, categoriaId: String, cuentaId: String, descripcion: String, fecha: Date) Gasto
         +eliminarGasto(gastoId: String) void
     }
@@ -109,7 +110,7 @@ direction TB
 
     class IngresoService {
         +crearIngreso(usuarioId: String, monto: Double, cuentaId: String, descripcion: String, fecha: Date) Ingreso
-        +listarIngresos(usuarioId: String, orden: String) Ingreso[]
+        +listarIngresos(usuarioId: String, orden: String) List~Ingreso~
         +editarIngreso(ingresoId: String, monto: Double, cuentaId: String, descripcion: String, fecha: Date) Ingreso
         +eliminarIngreso(ingresoId: String) void
     }
@@ -123,7 +124,7 @@ direction TB
 
     class TransferenciaService {
         +crearTransferencia(usuarioId: String, monto: Double, cuentaOrigenId: String, cuentaDestinoId: String, fecha: Date) Transferencia
-        +listarTransferencias(usuarioId: String, orden: String) Transferencia[]
+        +listarTransferencias(usuarioId: String, orden: String) List~Transferencia~
     }
 
     class MovimientoInterpretado {
@@ -149,30 +150,29 @@ direction TB
         +recibirMensaje(chatId: String, mensaje: String) void
     }
 
-    UsuarioService ..> SupabaseAuth : delega autenticacion
-    UsuarioService ..> Usuario : crea o retorna
+    UsuarioService ..> Usuario : crea/retorna
     CodigoVinculacion --> Usuario : pertenece a
-    TelegramService ..> CodigoVinculacion : gestiona
+    VinculacionService ..> CodigoVinculacion : crea/retorna
     Categoria --> Usuario : pertenece a
-    CategoriaService ..> Categoria : crea o retorna
-    CuentaService ..> Cuenta : consulta
+    CategoriaService ..> Categoria : crea/retorna
+    CuentaService ..> Cuenta : crea/retorna
     Movimiento --> Usuario : pertenece a
     Gasto --|> Movimiento
     Gasto --> Categoria : clasificado en
-    Gasto --> Cuenta : usa
-    GastoService ..> Gasto : crea o retorna
+    Gasto --> Cuenta : origen
+    GastoService ..> Gasto : crea/retorna
     Ingreso --|> Movimiento
-    Ingreso --> Cuenta : usa
-    IngresoService ..> Ingreso : crea o retorna
+    Ingreso --> Cuenta : destino
+    IngresoService ..> Ingreso : crea/retorna
     Transferencia --|> Movimiento
-    Transferencia --> Cuenta : origen o destino
-    TransferenciaService ..> Transferencia : crea o retorna
+    Transferencia --> Cuenta : origen/destino
+    TransferenciaService ..> Transferencia : crea/retorna
     GroqInterpreterService ..> MovimientoInterpretado : retorna
     TelegramBotSistema --> GastoService : usa
     TelegramBotSistema --> IngresoService : usa
     TelegramBotSistema --> TransferenciaService : usa
-    TelegramBotSistema --> TelegramService : usa
+    TelegramBotSistema --> VinculacionService : usa
     TelegramBotSistema --> CuentaService : usa
     TelegramBotSistema --> CategoriaService : usa
     TelegramBotSistema --> GroqInterpreterService : usa
-    Usuario "0..*" --> "0..*" Cuenta : utiliza en sus movimientos
+```
