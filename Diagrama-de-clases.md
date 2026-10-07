@@ -1,178 +1,168 @@
 ## Diagrama de clases
 ```mermaid
 classDiagram
-    direction TB
-
+direction TB
     class Usuario {
         -id: String
         -nombre: String
         -email: String
-        -passwordHash: String
-        -googleId: String
+        -categoriasSembradas: boolean
         -telegramChatId: String
         -creadoEn: Date
-        +darId() String
-        +darNombre() String
-        +darEmail() String
-        +tieneGoogle() boolean
-        +tieneTelegramVinculado() boolean
-        +darCreadoEn() Date
-    }
-
-    class UsuarioService {
-        +registrarConCorreo(nombre: String, email: String, passwordHash: String) Usuario
-        +iniciarSesionConCorreo(email: String, passwordHash: String) Usuario
-        +iniciarSesionConGoogle(googleId: String, email: String, nombre: String) Usuario
     }
 
     class CodigoVinculacion {
-        -id: String
-        -usuario: Usuario
         -codigo: String
+        -usuarioId: String
         -expiraEn: Date
         -usado: boolean
-        +darCodigo() String
-        +darExpiraEn() Date
-        +estaExpirado() boolean
-        +marcarComoUsado() void
+        -creadoEn: Date
     }
 
-    class VinculacionService {
-        +generarCodigo(usuarioId: String) CodigoVinculacion
-        +validarCodigo(codigo: String) Usuario
+    class TelegramService {
+        +generarCodigo(usuarioId: String) Object
+        +vincularChat(codigo: String, chatId: String) Object
+        +usuarioPorChat(chatId: String) Usuario
+        +estadoVinculacion(usuarioId: String) Object
+        +desvincular(usuarioId: String) void
     }
 
     class Categoria {
         -id: String
-        -usuario: Usuario
+        -usuarioId: String
         -nombre: String
         -esPredefinida: boolean
-        +darId() String
-        +darUsuario() Usuario
-        +darNombre() String
-        +esPredefinida() boolean
+        -color: String
+        -icono: String
     }
 
     class CategoriaService {
-        +crearCategoria(usuarioId: String, nombre: String) Categoria
-        +editarCategoria(categoriaId: String, nombre: String) Categoria
-        +eliminarCategoria(categoriaId: String) void
-        +listarCategorias(usuarioId: String) List~Categoria~
-        +buscarPorNombre(usuarioId: String, nombre: String) Categoria
+        +sembrarPredefinidasUnaVez(usuarioId: String) boolean
+        +listarCategorias(usuarioId: String) Categoria[]
+        +crearCategoria(usuarioId: String, nombre: String, color: String, icono: String) Categoria
+        +editarCategoria(usuarioId: String, categoriaId: String, nombre: String, color: String, icono: String) Categoria
+        +eliminarCategoria(usuarioId: String, categoriaId: String) void
     }
 
     class Cuenta {
         -id: String
         -nombre: String
-        +darId() String
-        +darNombre() String
     }
 
     class CuentaService {
-        +listarCuentas() List~Cuenta~
-        +buscarPorNombre(nombre: String) Cuenta
+        +listarCuentas() Cuenta[]
     }
 
     class Movimiento {
-        <<abstract>>
         -id: String
-        -usuario: Usuario
-        -monto: Double
+        -usuarioId: String
+        -monto: Number
         -fecha: Date
-        +darId() String
-        +darUsuario() Usuario
-        +darMonto() Double
-        +darFecha() Date
+        -creadoEn: Date
     }
 
     class Gasto {
-        -categoria: Categoria
-        -cuenta: Cuenta
+        -categoriaId: String
+        -cuentaId: String
         -descripcion: String
-        +darCategoria() Categoria
-        +darCuenta() Cuenta
-        +darDescripcion() String
     }
 
     class GastoService {
-        +crearGasto(usuarioId: String, categoriaId: String, monto: Double, cuentaId: String, descripcion: String, fecha: Date) Gasto
-        +listarGastos(usuarioId: String, orden: String) List~Gasto~
-        +editarGasto(gastoId: String, monto: Double, categoriaId: String, cuentaId: String, descripcion: String, fecha: Date) Gasto
-        +eliminarGasto(gastoId: String) void
+        +crearGasto(usuarioId: String, datos: Object) Gasto
+        +listarGastos(usuarioId: String, orden: String) Gasto[]
+        +editarGasto(usuarioId: String, gastoId: String, datos: Object) Gasto
+        +eliminarGasto(usuarioId: String, gastoId: String) void
     }
 
     class Ingreso {
-        -cuenta: Cuenta
+        -cuentaId: String
         -descripcion: String
-        +darCuenta() Cuenta
-        +darDescripcion() String
     }
 
     class IngresoService {
-        +crearIngreso(usuarioId: String, monto: Double, cuentaId: String, descripcion: String, fecha: Date) Ingreso
-        +listarIngresos(usuarioId: String, orden: String) List~Ingreso~
-        +editarIngreso(ingresoId: String, monto: Double, cuentaId: String, descripcion: String, fecha: Date) Ingreso
-        +eliminarIngreso(ingresoId: String) void
+        +crearIngreso(usuarioId: String, datos: Object) Ingreso
+        +listarIngresos(usuarioId: String, orden: String) Ingreso[]
+        +editarIngreso(usuarioId: String, ingresoId: String, datos: Object) Ingreso
+        +eliminarIngreso(usuarioId: String, ingresoId: String) void
     }
 
     class Transferencia {
-        -cuentaOrigen: Cuenta
-        -cuentaDestino: Cuenta
-        +darCuentaOrigen() Cuenta
-        +darCuentaDestino() Cuenta
+        -cuentaOrigenId: String
+        -cuentaDestinoId: String
     }
 
     class TransferenciaService {
-        +crearTransferencia(usuarioId: String, monto: Double, cuentaOrigenId: String, cuentaDestinoId: String, fecha: Date) Transferencia
-        +listarTransferencias(usuarioId: String, orden: String) List~Transferencia~
+        +crearTransferencia(usuarioId: String, datos: Object) Transferencia
+        +listarTransferencias(usuarioId: String, orden: String) Transferencia[]
+        +editarTransferencia(usuarioId: String, transferenciaId: String, datos: Object) Transferencia
+        +eliminarTransferencia(usuarioId: String, transferenciaId: String) void
+    }
+
+    class RespuestaGroq {
+        -tipo: String
+        -monto: Integer
+        -cuenta: String
+        -cuentaDestino: String
+        -categoria: String
+        -descripcion: String
+    }
+
+    class GroqService {
+        +interpretarMensaje(texto: String, contexto: Object) RespuestaGroq
     }
 
     class MovimientoInterpretado {
+        -reconocido: boolean
         -tipo: String
-        -monto: Double
-        -categoria: String
-        -cuenta: String
-        -cuentaDestino: String
+        -monto: Integer
         -descripcion: String
-        +darTipo() String
-        +darMonto() Double
-        +darCategoria() String
-        +darCuenta() String
-        +darCuentaDestino() String
-        +darDescripcion() String
+        -fecha: Date
+        -cuenta: Cuenta
+        -cuentaDestino: Cuenta
+        -categoria: Categoria
+        -cuentasDisponibles: Cuenta[]
+        -categoriasDisponibles: Categoria[]
     }
 
-    class GroqInterpreterService {
-        +interpretarMensaje(texto: String) MovimientoInterpretado
+    class InterpretacionService {
+        +interpretar(usuarioId: String, texto: String) MovimientoInterpretado
+        -buscarCuenta(nombre: String, cuentas: Cuenta[]) Cuenta
+        -buscarCategoria(nombre: String, categorias: Categoria[]) Categoria
     }
 
     class TelegramBotSistema {
         +recibirMensaje(chatId: String, mensaje: String) void
     }
 
-    UsuarioService ..> Usuario : crea/retorna
+    <<abstract>> Movimiento
+
     CodigoVinculacion --> Usuario : pertenece a
-    VinculacionService ..> CodigoVinculacion : crea/retorna
+    TelegramService ..> CodigoVinculacion : gestiona
+    TelegramService ..> Usuario : consulta y actualiza
     Categoria --> Usuario : pertenece a
-    CategoriaService ..> Categoria : crea/retorna
-    CuentaService ..> Cuenta : crea/retorna
-    Movimiento --> Usuario : pertenece a
+    CategoriaService ..> Categoria : gestiona
+    CuentaService ..> Cuenta : consulta
+    Usuario "1" --> "0..*" Movimiento : registra
+    Usuario "0..*" --> "0..*" Cuenta : utiliza en sus movimientos
     Gasto --|> Movimiento
-    Gasto --> Categoria : clasificado en
-    Gasto --> Cuenta : origen
-    GastoService ..> Gasto : crea/retorna
+    Gasto "0..*" --> "0..1" Categoria : clasificado en
+    Gasto --> Cuenta : usa
+    GastoService ..> Gasto : gestiona
     Ingreso --|> Movimiento
-    Ingreso --> Cuenta : destino
-    IngresoService ..> Ingreso : crea/retorna
+    Ingreso --> Cuenta : usa
+    IngresoService ..> Ingreso : gestiona
     Transferencia --|> Movimiento
-    Transferencia --> Cuenta : origen/destino
-    TransferenciaService ..> Transferencia : crea/retorna
-    GroqInterpreterService ..> MovimientoInterpretado : retorna
+    Transferencia --> Cuenta : cuenta de origen
+    Transferencia --> Cuenta : cuenta de destino
+    TransferenciaService ..> Transferencia : gestiona
+    GroqService ..> RespuestaGroq : devuelve JSON
+    InterpretacionService ..> GroqService : solicita interpretación
+    InterpretacionService ..> CuentaService : obtiene cuentas
+    InterpretacionService ..> CategoriaService : obtiene categorías
+    InterpretacionService ..> MovimientoInterpretado : resuelve datos y asigna fecha de hoy
+    TelegramBotSistema --> TelegramService : usa
+    TelegramBotSistema --> InterpretacionService : usa
     TelegramBotSistema --> GastoService : usa
     TelegramBotSistema --> IngresoService : usa
     TelegramBotSistema --> TransferenciaService : usa
-    TelegramBotSistema --> VinculacionService : usa
-    TelegramBotSistema --> CuentaService : usa
-    TelegramBotSistema --> CategoriaService : usa
-    TelegramBotSistema --> GroqInterpreterService : usa
 ```
