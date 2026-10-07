@@ -1,11 +1,10 @@
-## Registrar gasto/ingreso t
-<img width="1920" height="1990" alt="Diagrama de secuencia - Gasto o ingreso por Telegram (conceptual) pdf" src="https://github.com/user-attachments/assets/45160ed0-10ce-44e6-af23-4c92981b2f61" />
-
+## Registrar gasto/ingreso 
+<img width="1400" height="1000" alt="diagrama_gastos_ingresos_conceptual" src="https://github.com/user-attachments/assets/972c2826-1bce-417c-87cc-98f193a82020" />
 
 
 
 ## Registrar transferencia telegram
-<img width="1920" height="1900" alt="Diagrama de secuencia - Transferencia por Telegram (conceptual) pdf" src="https://github.com/user-attachments/assets/2b1debf3-2a1c-4c85-9aa0-eddf96027788" />
+<img width="1400" height="1000" alt="diagrama_transferencias_conceptual" src="https://github.com/user-attachments/assets/acfe9c3b-639b-4657-94f4-0d73ff3738c8" />
 
 
 
