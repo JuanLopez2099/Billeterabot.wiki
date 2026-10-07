@@ -1,1 +1,2 @@
-<img width="1472" height="600" alt="uml drawio" src="https://github.com/user-attachments/assets/e01b5c0e-77c5-4efe-9f06-67ca9d81b847" />
+<img width="1492" height="1110" alt="Diagrama ER actualizado drawio" src="https://github.com/user-attachments/assets/f2ef808d-47c0-4218-9baf-b1cfc93af20f" />
+
