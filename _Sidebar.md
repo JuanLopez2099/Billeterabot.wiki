@@ -29,3 +29,5 @@
 ## Herramientas
 
 - [[Herramientas|Herramientas]]
+
+## Gestion riesgos de software
