@@ -31,3 +31,4 @@
 - [[Herramientas|Herramientas]]
 
 ## Gestion riesgos de software
+- [[Gestion de riesgos de software|Gestion de riesgos de software]]
