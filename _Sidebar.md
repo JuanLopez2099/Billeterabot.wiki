@@ -32,3 +32,6 @@
 
 ## Gestion riesgos de software
 - [[Gestion de riesgos de software|Gestion de riesgos de software]]
+
+## Pruebas del software
+- [[Tests|Test]]
