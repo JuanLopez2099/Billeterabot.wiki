@@ -25,13 +25,14 @@
 - [[Diagrama ER|Diagrama-ER]]
 - [[Diagrama de clases|Diagrama-de-clases]]
 - [[Diagramas de secuencia|Diagramas-de-secuencia]]
+- [[Diagramas de arquitectura|Diagramas-de-arquitectura]]
 
 ## Herramientas
 
 - [[Herramientas|Herramientas]]
 
 ## Gestion riesgos de software
-- [[Gestion de riesgos de software|Gestion de riesgos de software]]
+- [[Gestion de riesgos de software|Gestion-de-riesgos-de-software]]
 
 ## Pruebas del software
 - [[Tests|Test]]
