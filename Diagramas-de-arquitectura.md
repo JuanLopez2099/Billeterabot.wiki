@@ -1,1 +1,2 @@
-<img width="1472" height="600" alt="Diagrama arquitectura drawio" src="https://github.com/user-attachments/assets/ab9f1c3d-fe6f-4317-9b52-7458e2dc51c4" />
+
+<img width="1472" height="600" alt="Diagrama arquitectura drawio (2)" src="https://github.com/user-attachments/assets/ebb6eba7-3470-40a5-802a-5cf0bc6b4d4b" />
